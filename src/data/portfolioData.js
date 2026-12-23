@@ -8,9 +8,8 @@ export const PROFILE = {
   location: 'Mumbai, India',
   brand: 'IB products',
   links: {
-    github: 'https://github.com/user-9967',
+    github: 'https://github.com/ismailshah-CS',
     linkedin: 'https://www.linkedin.com/in/ismail-shah-b179b5420',
-    instagram: 'https://www.instagram.com/ismailbuilts/',
     resume: '/Ismail-Shah-Resume.pdf',
   },
 };
@@ -34,8 +33,8 @@ export const PROJECTS = [
     tags: ['React', 'Capacitor 9', 'Leaflet', 'Android CI'],
     image: '/images/nikar-ss.webp',
     imageAlt: 'Preview of NIKAR Android fitness and GPS tracking app',
-    liveUrl: 'https://github.com/user-9967/Nikar/releases',
-    githubUrl: 'https://github.com/user-9967/Nikar',
+    liveUrl: 'https://github.com/ismailshah-CS/Nikar/releases',
+    githubUrl: 'https://github.com/ismailshah-CS/Nikar',
     ctaLabel: 'Download APK',
     metrics: ['Live GPS & M:SS Pace', 'Photo/Video Story Export', 'In-App Auto-Updater'],
     specs: [
@@ -56,7 +55,7 @@ export const PROJECTS = [
     image: '/images/campus-beam-ss.webp',
     imageAlt: 'Preview of CampusBeam P2P and offline file sharing platform',
     liveUrl: 'https://campus-beam.pages.dev/',
-    githubUrl: 'https://github.com/user-9967/campus-beam',
+    githubUrl: 'https://github.com/ismailshah-CS/campus-beam',
     metrics: ['Zero Size Limit', '6-Digit & QR Pairing', 'Ephemeral Auto-Wipe'],
     specs: [
       { label: 'Transport', value: 'WebRTC + Edge Fallback' },
@@ -76,7 +75,7 @@ export const PROJECTS = [
     image: '/images/linkflow-ss.webp',
     imageAlt: 'Screenshot preview of LinkFlow personal link organizer interface',
     liveUrl: 'https://linkkflow.vercel.app',
-    githubUrl: 'https://github.com/user-9967/LINKKFLOW',
+    githubUrl: 'https://github.com/ismailshah-CS/LINKKFLOW',
     metrics: ['Zero-Backend Persistence', 'Master-Password Lock', 'JSON Snapshot Export'],
     specs: [
       { label: 'Storage', value: 'LocalStorage Vault' },
